@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<!--
+==============================================================================
+|| NAME     : index.html
+|| FUNCTION : Personal site of Massimiliano Caretti on GitHub Pages.
+||            SEO metadata (Open Graph, JSON-LD Person + project list) and
+||            one card per open-source project. Self-contained: no web
+||            fonts, no JavaScript, no external requests.
+==============================================================================
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Massimiliano Caretti · AI, Bioinformatics, Robotics, Neuroscience · Open-source projects</title>
+  <meta name="description" content="Massimiliano Caretti (massimiliano-caretti, Massimiliano Caretti of Mother Becheroni): open-source software in Artificial Intelligence, Bioinformatics, Robotics and Neuroscience, written in Python, Julia and Rust. Projects: CarlEgid_MCB, DEAR_AI_TEXT_ME_MCB, OUTLIER_MCB, Lappato_MCB, TRONG_MCB.">
+  <meta name="keywords" content="Massimiliano Caretti, massimiliano-caretti, Massimiliano Caretti of Mother Becheroni, Massimiliano Caretti di Madre Becheroni, _maxcaretti, Artificial Intelligence, Bioinformatics, Robotics, Neuroscience, Python, Julia, Rust, MCP server, AI agents, RAG, fine-tuning, CarlEgid_MCB, DEAR_AI_TEXT_ME_MCB, OUTLIER_MCB, Lappato_MCB, TRONG_MCB">
+  <meta name="author" content="Massimiliano Caretti">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://massimiliano-caretti.github.io/">
+  <link rel="me" href="https://github.com/massimiliano-caretti">
+  <link rel="me" href="https://x.com/_maxcaretti">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%238B6CFF'/%3E%3Cstop offset='1' stop-color='%2322D3C5'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='28' font-weight='700' fill='%23fff' text-anchor='middle'%3EMC%3C/text%3E%3C/svg%3E">
+  <meta name="color-scheme" content="light dark">
+
+  <!-- ******************************************************************
+       * OPEN GRAPH / SOCIAL PREVIEW
+       ****************************************************************** -->
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Massimiliano Caretti">
+  <meta property="og:title" content="Massimiliano Caretti · Open-source AI projects">
+  <meta property="og:description" content="Artificial Intelligence, Bioinformatics, Robotics, Neuroscience. Python, Julia, Rust. Five open-source projects: local AI engine, Telegram bridge for AI agents, falsification engine, ML pipeline auditor, three-player game.">
+  <meta property="og:url" content="https://massimiliano-caretti.github.io/">
+  <meta property="profile:first_name" content="Massimiliano">
+  <meta property="profile:last_name" content="Caretti">
+  <meta property="profile:username" content="massimiliano-caretti">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@_maxcaretti">
+  <meta name="twitter:creator" content="@_maxcaretti">
+  <meta name="twitter:title" content="Massimiliano Caretti · Open-source AI projects">
+  <meta name="twitter:description" content="Artificial Intelligence, Bioinformatics, Robotics, Neuroscience. Python, Julia, Rust.">
+
+  <!-- ******************************************************************
+       * STRUCTURED DATA (schema.org ProfilePage > Person, ItemList)
+       ****************************************************************** -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://massimiliano-caretti.github.io/#person",
+        "name": "Massimiliano Caretti",
+        "givenName": "Massimiliano",
+        "familyName": "Caretti",
+        "alternateName": ["Massimiliano Caretti of Mother Becheroni", "Massimiliano Caretti di Madre Becheroni", "massimiliano-caretti", "_maxcaretti"],
+        "url": "https://massimiliano-caretti.github.io/",
+        "sameAs": [
+          "https://github.com/massimiliano-caretti",
+          "https://x.com/_maxcaretti"
+        ],
+        "knowsAbout": ["Artificial Intelligence", "Bioinformatics", "Robotics", "Neuroscience", "Python", "Julia", "Rust", "Model Context Protocol", "Large language models", "Retrieval-augmented generation"],
+        "knowsLanguage": ["it", "en"]
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://massimiliano-caretti.github.io/#page",
+        "url": "https://massimiliano-caretti.github.io/",
+        "name": "Massimiliano Caretti",
+        "inLanguage": "en",
+        "dateModified": "2026-12-13",
+        "mainEntity": { "@id": "https://massimiliano-caretti.github.io/#person" },
+        "hasPart": { "@id": "https://massimiliano-caretti.github.io/#projects" }
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://massimiliano-caretti.github.io/#projects",
+        "name": "Open-source projects by Massimiliano Caretti",
+        "itemListElement": [
+          {
+            "@type": "ListItem", "position": 1,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "CarlEgid_MCB",
+              "description": "Local AI engine: coding agent, RAG, fine-tuning of local models and MCP server.",
+              "codeRepository": "https://github.com/massimiliano-caretti/CarlEgid_MCB",
+              "programmingLanguage": "Python",
+              "license": "https://opensource.org/licenses/MIT",
+              "author": { "@id": "https://massimiliano-caretti.github.io/#person" }
+            }
+          },
+          {
+            "@type": "ListItem", "position": 2,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "DEAR_AI_TEXT_ME_MCB",
+              "description": "Two-way Telegram messaging bridge and MCP server for AI agents.",
+              "codeRepository": "https://github.com/massimiliano-caretti/DEAR_AI_TEXT_ME_MCB",
+              "programmingLanguage": "Python",
+              "license": "https://opensource.org/licenses/MIT",
+              "author": { "@id": "https://massimiliano-caretti.github.io/#person" }
+            }
+          },
+          {
+            "@type": "ListItem", "position": 3,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "OUTLIER_MCB",
+              "description": "Domain-agnostic assumption-negation and falsification engine.",
+              "codeRepository": "https://github.com/massimiliano-caretti/OUTLIER_MCB",
+              "programmingLanguage": "Python",
+              "license": "https://opensource.org/licenses/MIT",
+              "author": { "@id": "https://massimiliano-caretti.github.io/#person" }
+            }
+          },
+          {
+            "@type": "ListItem", "position": 4,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "Lappato_MCB",
+              "description": "Rule-based ML pipeline auditor and literature retriever.",
+              "codeRepository": "https://github.com/massimiliano-caretti/Lappato_MCB",
+              "programmingLanguage": "Python",
+              "license": "https://opensource.org/licenses/MIT",
+              "author": { "@id": "https://massimiliano-caretti.github.io/#person" }
+            }
+          },
+          {
+            "@type": "ListItem", "position": 5,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "TRONG_MCB",
+              "description": "Three-player triangular paddle game in one HTML file.",
+              "codeRepository": "https://github.com/massimiliano-caretti/TRONG_MCB",
+              "programmingLanguage": ["HTML", "JavaScript"],
+              "license": "https://opensource.org/licenses/MIT",
+              "author": { "@id": "https://massimiliano-caretti.github.io/#person" }
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- ******************************************************************
+       * STYLES
+       * Inline, no web fonts, no JavaScript: one request for the page.
+       ****************************************************************** -->
+  <style>
+    :root {
+      --bg: #F5F6FA; --surface: #FFFFFF; --text: #12151D; --text-2: #4A5163;
+      --border: rgba(16, 19, 27, .10); --violet: #6E4FE8; --teal: #22D3C5; --chip: #EEF0F6;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #090B10; --surface: #10131B; --text: #E8EBF3; --text-2: #A3A9BA;
+              --border: rgba(255, 255, 255, .10); --violet: #A08BFF; --chip: #161A24; }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; color: var(--text); background: var(--bg);
+      font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+    main { max-width: 1080px; margin: 0 auto; padding: 64px 24px 40px; }
+    header { text-align: center; }
+    .mark { width: 76px; height: 76px; border-radius: 20px; display: inline-grid; place-items: center;
+            font-weight: 700; font-size: 30px; color: #fff; background: linear-gradient(135deg, #8B6CFF, var(--teal)); }
+    h1 { font-size: clamp(32px, 5.5vw, 50px); line-height: 1.1; margin: 18px 0 6px; letter-spacing: -.02em; }
+    .aka { margin: 0 0 18px; color: var(--text-2); font-size: 17px; }
+    .aka code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 15px; background: var(--chip);
+                padding: 1px 7px; border-radius: 6px; }
+    .chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 0 0 12px; padding: 0; list-style: none; }
+    .chips li { background: var(--surface); border: 1px solid var(--border); border-radius: 999px; padding: 4px 14px; font-size: 14px; }
+    .chips--lang li { background: var(--chip); border-color: transparent; font-family: ui-monospace, Menlo, Consolas, monospace; }
+    .lead { font-size: 18px; color: var(--text-2); max-width: 700px; margin: 22px auto 28px; }
+    .actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    .btn { display: inline-block; padding: 11px 22px; border-radius: 12px; font-weight: 600; text-decoration: none; }
+    .btn--primary { color: #fff; background: linear-gradient(135deg, #8B6CFF, #14A89D); }
+    .btn--ghost { color: var(--text); border: 1px solid var(--border); background: var(--surface); }
+    h2 { font-size: 26px; margin: 64px 0 18px; letter-spacing: -.01em; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+    .card { display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--border);
+            border-radius: 16px; padding: 20px; }
+    .card h3 { margin: 0 0 4px; font-size: 19px; }
+    .card h3 a { color: var(--text); text-decoration: none; }
+    .card h3 a:hover { color: var(--violet); }
+    .tagline { margin: 0 0 10px; font-weight: 600; color: var(--violet); font-size: 15px; }
+    .card p { margin: 0 0 14px; color: var(--text-2); }
+    .meta { margin-top: auto; display: flex; justify-content: space-between; align-items: center; gap: 8px;
+            font-size: 13px; color: var(--text-2); }
+    .meta a { color: var(--violet); font-weight: 600; text-decoration: none; }
+    a { color: var(--violet); }
+    footer { border-top: 1px solid var(--border); margin-top: 64px; padding-top: 20px; font-size: 13px; color: var(--text-2); }
+  </style>
+</head>
+<body>
+  <main>
+    <!-- ****************************************************************
+         * HERO
+         **************************************************************** -->
+    <header>
+      <div class="mark" aria-hidden="true">MC</div>
+      <h1>Massimiliano Caretti</h1>
+      <p class="aka">Massimiliano Caretti of Mother Becheroni · <code>massimiliano-caretti</code></p>
+      <ul class="chips" aria-label="Fields">
+        <li>Artificial Intelligence</li><li>Bioinformatics</li><li>Robotics</li><li>Neuroscience</li>
+      </ul>
+      <ul class="chips chips--lang" aria-label="Programming languages">
+        <li>Python</li><li>Julia</li><li>Rust</li>
+      </ul>
+      <p class="lead">I build open-source software for Artificial Intelligence and science: a local AI engine with a coding
+        agent, a messaging bridge between AI agents and people, a falsification engine for new ideas, an auditor for
+        machine-learning pipelines, and a small browser game. Most projects ship as Python libraries and MCP servers,
+        under the MIT License.</p>
+      <div class="actions">
+        <a class="btn btn--primary" href="https://github.com/massimiliano-caretti" rel="me">GitHub · massimiliano-caretti</a>
+        <a class="btn btn--ghost" href="https://x.com/_maxcaretti" rel="me">X · @_maxcaretti</a>
+      </div>
+    </header>
+
+    <!-- ****************************************************************
+         * PROJECTS
+         **************************************************************** -->
+    <section aria-labelledby="projects">
+      <h2 id="projects">Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <h3><a href="https://github.com/massimiliano-caretti/CarlEgid_MCB">CarlEgid_MCB</a></h3>
+          <p class="tagline">Local AI engine, coding agent, RAG, fine-tuning &amp; MCP server</p>
+          <p>An AI application that runs on your own computer: it chats, writes and tests code, searches your
+            documents, generates media and fine-tunes local models (Ollama, llama.cpp). Usable from the terminal,
+            from Python, from MCP and OpenAI / Anthropic-compatible clients, or from an optional web interface.</p>
+          <div class="meta"><span>Python · MIT</span><a href="https://github.com/massimiliano-caretti/CarlEgid_MCB">Repository →</a></div>
+        </article>
+        <article class="card">
+          <h3><a href="https://github.com/massimiliano-caretti/DEAR_AI_TEXT_ME_MCB">DEAR_AI_TEXT_ME_MCB</a></h3>
+          <p class="tagline">Two-way Telegram messaging bridge &amp; MCP server for AI agents</p>
+          <p>Lets a running program or an AI coding assistant text you on Telegram: progress updates, plots and
+            files, and questions that wait for your reply. Python library, MCP server and optional web GUI.</p>
+          <div class="meta"><span>Python · MIT</span><a href="https://github.com/massimiliano-caretti/DEAR_AI_TEXT_ME_MCB">Repository →</a></div>
+        </article>
+        <article class="card">
+          <h3><a href="https://github.com/massimiliano-caretti/OUTLIER_MCB">OUTLIER_MCB</a></h3>
+          <p class="tagline">Domain-agnostic assumption-negation &amp; falsification engine</p>
+          <p>Pushes a language model past its default answers by breaking a named hidden assumption, then lets an
+            external test (prior-art search, a failing test that must pass, a prover) decide which ideas survive.
+            Pure Python, works offline, with local or online models.</p>
+          <div class="meta"><span>Python · MIT</span><a href="https://github.com/massimiliano-caretti/OUTLIER_MCB">Repository →</a></div>
+        </article>
+        <article class="card">
+          <h3><a href="https://github.com/massimiliano-caretti/Lappato_MCB">Lappato_MCB</a></h3>
+          <p class="tagline">Rule-based ML pipeline auditor &amp; literature retriever</p>
+          <p>Reads the diagnostic CSV files a machine-learning pipeline already writes, flags methodological
+            weaknesses against documented thresholds and retrieves scholarly literature on each one from arXiv,
+            OpenAlex and Crossref. Python library and MCP server, standard library only.</p>
+          <div class="meta"><span>Python · MIT</span><a href="https://github.com/massimiliano-caretti/Lappato_MCB">Repository →</a></div>
+        </article>
+        <article class="card">
+          <h3><a href="https://github.com/massimiliano-caretti/TRONG_MCB">TRONG_MCB</a></h3>
+          <p class="tagline">Three-player triangular paddle game in one HTML file</p>
+          <p>A paddle game on a triangular field, delivered as one self-contained HTML file: play against the
+            computer offline, or with up to two friends phone to phone over WebRTC. Italian and English interface.</p>
+          <div class="meta"><span>HTML · JavaScript · MIT</span><a href="https://github.com/massimiliano-caretti/TRONG_MCB">Repository →</a></div>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      © 2026 Massimiliano Caretti ·
+      <a href="https://github.com/massimiliano-caretti" rel="me">GitHub</a> ·
+      <a href="https://x.com/_maxcaretti" rel="me">X</a> ·
+      Project names, descriptions and licences are those of the linked repositories.
+    </footer>
+  </main>
+</body>
+</html>
